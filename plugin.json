@@ -1,0 +1,17 @@
+{
+  "name": "pro-reading-information-diet-curator",
+  "displayName": "Curating a High-Signal Information Diet and Anti-Doomscroll Routine (Xây dựng chế độ nạp thông tin chất lượng cao và cai thói quen Doomscroll)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-reading-information-diet-curator",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Curating a High-Signal Information Diet and Anti-Doomscroll Routine | Xây dựng chế độ nạp thông tin chất lượng cao và cai thói quen Doomscroll - Thiết lập thói quen đọc và tiếp nhận",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-reading-information-diet-curator (Xây dựng chế độ nạp thông tin chất lượng cao và cai thói quen Doomscroll) to my current task",
+    "Validate inputs and checklist for pro-reading-information-diet-curator"
+  ]
+}
